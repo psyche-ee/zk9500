@@ -1,0 +1,11 @@
+# Python virtual environment
+venv/
+
+# SQLite database
+db.sqlite3
+
+# IDE settings
+.idea/
+
+__pycache__/
+*.pyc
